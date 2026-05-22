@@ -3,7 +3,6 @@ package com.jobtracker;
 import java.time.LocalDate;
 
 public class Job {
-    public static int  idCounter=1;
         private long id;
         private String company;
         private String position;
@@ -13,7 +12,6 @@ public class Job {
         private String location;     //  Irvine CA , Remote, Hybrid
 
         public Job(String company, String position, double salary, JobStatus status, LocalDate appliedDate, String location) {
-            this.id = idCounter++;
             this.company = company;
             this.position = position;
             this.salary = salary;
